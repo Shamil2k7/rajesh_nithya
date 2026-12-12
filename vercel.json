@@ -9,6 +9,18 @@
     {
       "source": "/rajesh-nithyar-reception/:path*",
       "destination": "https://rajesh-nithya.vercel.app/rajesh-nithyar-reception/:path*"
+    },
+    {
+      "source": "/rinas-dilfa",
+      "destination": "https://rinasdilfa.vercel.app/rinas-dilfa"
+    },
+    {
+      "source": "/rinas-dilfa/:path*",
+      "destination": "https://rinasdilfa.vercel.app/rinas-dilfa/:path*"
+    },
+    {
+      "source": "/rinas-dilfa-static/:path*",
+      "destination": "https://rinasdilfa.vercel.app/rinas-dilfa-static/:path*"
     }
   ]
 }
