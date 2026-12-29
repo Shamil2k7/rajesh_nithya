@@ -1,9 +1,10 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  reactStrictMode: true,
-  images: {
-    unoptimized: true
-  }
-};
-
-export default nextConfig;
+async rewrites() {
+  return {
+    beforeFiles: [
+      {
+        source: '/list/:path*',
+        destination: 'https://weddinginvitelik.vercel.app/list/:path*',
+      },
+    ],
+  };
+},
